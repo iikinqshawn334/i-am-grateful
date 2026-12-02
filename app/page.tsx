@@ -212,7 +212,7 @@ export default function Page() {
             <div className="reflection-banner"><span className="reflection-icon"><Icon name="sparkle" size={20} /></span><div><span className="reflection-label">A THOUGHT FOR TODAY</span><p>“{reflection}”</p></div></div>
 
             <div className="editor-card">
-              <div className="editor-heading"><span class="editor-icon"><Icon name="leaf" size={21} /></span><div><p className="prompt">What are you grateful for?</p><span className="prompt-hint">There is no right answer. Just begin where you are.</span></div></div>
+              <div className="editor-heading"><span className="editor-icon"><Icon name="leaf" size={21} /></span><div><p className="prompt">What are you grateful for?</p><span className="prompt-hint">There is no right answer. Just begin where you are.</span></div></div>
               <form onSubmit={addEntry}>
                 <textarea value={text} onChange={(event) => setText(event.target.value)} placeholder={prompt} maxLength={500} aria-label="Write a gratitude entry" />
                 <div className="editor-footer"><span className={text.length > 450 ? "counter counter-near" : "counter"}>{text.length}<span> / 500</span></span><button type="submit" disabled={!text.trim()}><span>Add gratitude</span><span className="button-sparkle"><Icon name="sparkle" size={16} /></span></button></div>
